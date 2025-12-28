@@ -25,8 +25,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+          <nav className="border-b p-4 flex gap-6 text-sm font-medium">
+  <a href="/dashboard">Dashboard</a>
+  <a href="/app/audit">Audit</a>
+  <a href="/platform">Platform</a>
+  <a href="/app/architecture">Architecture</a>
+</nav>
         {children}
       </body>
     </html>

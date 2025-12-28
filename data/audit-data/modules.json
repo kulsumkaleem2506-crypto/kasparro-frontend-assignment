@@ -1,0 +1,121 @@
+[
+  {
+    "id": "ai-visibility",
+    "name": "AI Visibility",
+    "score": 78,
+    "insights": [
+      "Brand appears in AI-generated answers for branded queries",
+      "Low visibility for non-branded, discovery queries"
+    ],
+    "issues": [
+      "Weak entity signals across pages",
+      "Limited structured content for AI parsing"
+    ],
+    "recommendations": [
+      "Strengthen entity-based content clusters",
+      "Add structured schema to key pages"
+    ]
+  },
+  {
+    "id": "eeat",
+    "name": "Trust & EEAT",
+    "score": 64,
+    "insights": [
+      "Author credibility signals are minimal",
+      "Low expert citations across core content"
+    ],
+    "issues": [
+      "No author profile pages",
+      "Lack of trust signals for AI systems"
+    ],
+    "recommendations": [
+      "Create author and reviewer profiles",
+      "Add expert citations and references"
+    ]
+  },
+  {
+    "id": "non-branded-coverage",
+    "name": "Non-Branded Keyword Coverage",
+    "score": 58,
+    "insights": [
+      "Content ranks primarily for branded keywords",
+      "Low presence in exploratory AI queries"
+    ],
+    "issues": [
+      "Missing informational content",
+      "Over-optimization for branded terms"
+    ],
+    "recommendations": [
+      "Create problem-solution content",
+      "Target non-branded, intent-driven queries"
+    ]
+  },
+  {
+    "id": "entity-strength",
+    "name": "Entity Strength",
+    "score": 61,
+    "insights": [
+      "Primary brand entity is weakly defined",
+      "Limited association with related industry entities"
+    ],
+    "issues": [
+      "No clear entity graph",
+      "Inconsistent naming across pages"
+    ],
+    "recommendations": [
+      "Define a clear brand entity",
+      "Strengthen internal linking between entities"
+    ]
+  },
+  {
+    "id": "content-structure",
+    "name": "Content Structure",
+    "score": 70,
+    "insights": [
+      "Content is readable but not optimized for AI parsing",
+      "Headings lack semantic clarity"
+    ],
+    "issues": [
+      "Poor heading hierarchy",
+      "Missing summaries and definitions"
+    ],
+    "recommendations": [
+      "Improve semantic heading structure",
+      "Add summaries for AI comprehension"
+    ]
+  },
+  {
+    "id": "technical-ai-readiness",
+    "name": "Technical AI Readiness",
+    "score": 66,
+    "insights": [
+      "Pages load efficiently",
+      "Partial schema implementation detected"
+    ],
+    "issues": [
+      "Incomplete structured data",
+      "Missing AI-friendly metadata"
+    ],
+    "recommendations": [
+      "Expand structured data coverage",
+      "Optimize metadata for AI systems"
+    ]
+  },
+  {
+    "id": "citation-authority",
+    "name": "Citation & Authority",
+    "score": 59,
+    "insights": [
+      "Low external mentions in authoritative sources",
+      "Limited backlinks from trusted domains"
+    ],
+    "issues": [
+      "Weak authority signals",
+      "Few industry citations"
+    ],
+    "recommendations": [
+      "Earn citations from trusted publications",
+      "Increase authoritative backlinks"
+    ]
+  }
+]

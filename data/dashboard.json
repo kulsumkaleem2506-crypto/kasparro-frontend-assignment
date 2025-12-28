@@ -1,0 +1,9 @@
+{
+  "brand": "Kasparro Demo Brand",
+  "lastAudit": "2025-01-05",
+  "metrics": {
+    "aiVisibility": 78,
+    "trustEEAT": 64,
+    "nonBrandedCoverage": 58
+  }
+}
